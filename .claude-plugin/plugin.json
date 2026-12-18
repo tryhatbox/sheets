@@ -1,0 +1,18 @@
+{
+  "name": "hatbox-sheets",
+  "version": "1.0.0",
+  "description": "Get the numbers you need in one clean sheet: businesses, prices, reviews, search volumes, social stats. Say \"set up hatbox sheet builder\" after installing.",
+  "author": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "homepage": "https://tryhatbox.com/sheets",
+  "repository": "https://github.com/tryhatbox/sheets",
+  "license": "MIT",
+  "skills": "./skills/",
+  "keywords": [
+    "hatbox",
+    "mcp",
+    "spreadsheets"
+  ]
+}

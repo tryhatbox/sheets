@@ -1,0 +1,17 @@
+{
+  "name": "hatbox-sheets",
+  "owner": {
+    "name": "Hatbox",
+    "url": "https://tryhatbox.com"
+  },
+  "plugins": [
+    {
+      "name": "hatbox-sheets",
+      "source": "./",
+      "description": "Get the numbers you need in one clean sheet: businesses, prices, reviews, search volumes, social stats. Say \"set up hatbox sheet builder\" after installing."
+    }
+  ],
+  "metadata": {
+    "description": "Hatbox Sheet Builder by tryhatbox.com: Get the numbers you need in one clean sheet: businesses, prices, reviews, search volumes, social stats. Say \"set up hatbox sheet builder\" after installing."
+  }
+}
