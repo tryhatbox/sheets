@@ -10,6 +10,8 @@ Tell your AI agent (Claude Code, Codex, Cursor, OpenClaw):
 setup tryhatbox/sheets
 ```
 
+Type it with the slash: `setup tryhatbox sheets` (no slash) doesn't work. The web address works too:
+`set up hatbox - tryhatbox.com/sheets`.
 It asks for your email, connects Sheet Builder and tells you what to type first. You don't type any commands.
 Free to start: 100 credits, no card.
 
